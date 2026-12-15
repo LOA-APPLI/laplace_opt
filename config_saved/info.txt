@@ -1,0 +1,2 @@
+This folder is made to keep a saved version of the "app_config.ini" and "config.ini" files
+which belongs to the root folder (next to "main.py" for the "app_config") and in the "model_contruction" folder (next to the "__init__.py" file).
